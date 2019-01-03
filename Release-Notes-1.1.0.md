@@ -202,3 +202,7 @@ Using the new improved version, the total number of garbage collections is reduc
             }
         }
     }
+
+|  Method |    Mean |   Error |  StdDev | Gen 0/1k Op | Gen 1/1k Op | Gen 2/1k Op | Allocated Memory/Op |
+|-------- |--------:|--------:|--------:|------------:|------------:|------------:|--------------------:|
+| Request | 13.90 s | 27.00 s | 7.012 s |           - |           - |           - |               144 B |
