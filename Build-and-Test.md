@@ -26,8 +26,8 @@ You can build the [`Millistream.NET.sln` solution](https://github.com/mgnsm/Mill
 
     On **macOS** you download and install a `.pkg` file, for example in a Bash shell:
 
-        curl -O https://packages.millistream.com/macOS/libmdf-1.0.21.pkg 
-        sudo installer -pkg libmdf-1.0.21.pkg -target /
+        curl -O https://packages.millistream.com/macOS/libmdf-1.0.23.pkg 
+        sudo installer -pkg libmdf-1.0.23.pkg -target /
 
     On **Linux**, the native API and the dependent libraries are available through your distribution repository. Below is an example of how to install everything needed using the `apt-get` command-line tool on Ubuntu:
 
