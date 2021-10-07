@@ -16,4 +16,4 @@ Separate CI pipelines/actions are used to validate the PRs:
 The main reason for having separate CI actions is for the `GITHUB_RUN_NUMBER` default environment variable, which is used to version the assemblies, to only be increased when the `main` branch is built.
 
 ## Deployment
-The NuGet packages that are produced by the CD actions are currently being manually validated and uploaded to NuGet.
+The packages that are produced by the CD actions are currently being manually validated and uploaded to NuGet.
