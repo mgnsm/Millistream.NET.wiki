@@ -1,5 +1,5 @@
 # Continuous Integration and Delivery (CI/CD)
-Millistream.NET is continuously integrated using GitHub Actions. Each pull-request (PR) against any of the protected `main` and `development` branches is automatically validated (the source code is built and tested) on cloud-hosted runners for macOS, Linux and Windows using the .NET Core CLI.
+Millistream.NET is continuously integrated using GitHub Actions. Each pull-request (PR) against the protected `main` branch is automatically validated (the source code is built and tested) on cloud-hosted runners for macOS, Linux and Windows using the .NET Core CLI.
 
 There is a YAML-based CD pipeline (or action) for each package ([Millistream.Streaming](https://www.nuget.org/packages/Millistream.Streaming) and [Millistream.Streaming.DataTypes](https://www.nuget.org/packages/Millistream.Streaming.DataTypes)) that builds and validates the `main` branch, versions the assemblies and produces a NuGet package:
 
